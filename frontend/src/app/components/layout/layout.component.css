@@ -1,0 +1,129 @@
+/* Custom styles for PanelMenu in dark sidebar */
+::ng-deep .p-panelmenu,
+::ng-deep .p-panelmenu * {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+::ng-deep .p-panelmenu-panel {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+}
+
+::ng-deep .p-panelmenu-header {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  color: white !important;
+  padding: 0.5rem 0 !important;
+  margin-bottom: 0.25rem !important;
+  border-radius: 0 !important;
+}
+
+::ng-deep .p-panelmenu-header:hover {
+  background: transparent !important;
+  background-color: transparent !important;
+  color: #14b8a6 !important;
+}
+
+/* Parent menu highlighted when submenu item is active */
+::ng-deep .p-panelmenu-panel:has(.router-link-active) .p-panelmenu-header {
+  color: #14b8a6 !important;
+}
+
+::ng-deep .p-panelmenu-panel:has(.router-link-active) .p-panelmenu-header a .p-menuitem-icon {
+  color: #14b8a6 !important;
+}
+
+::ng-deep .p-panelmenu-header a {
+  color: white !important;
+  font-weight: 500 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+::ng-deep .p-panelmenu-header a:hover {
+  color: #14b8a6 !important;
+}
+
+::ng-deep .p-panelmenu-content {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  padding-left: 1.5rem !important;
+  padding-top: 0.25rem !important;
+  padding-bottom: 0.5rem !important;
+}
+
+::ng-deep .p-menuitem {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+}
+
+::ng-deep .p-menuitem-link {
+  color: #9ca3af !important;
+  padding: 0.35rem 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  margin-bottom: 0 !important;
+  border: none !important;
+}
+
+::ng-deep .p-menuitem-link:hover {
+  background: transparent !important;
+  background-color: transparent !important;
+  color: #14b8a6 !important;
+}
+
+::ng-deep .p-menuitem-link.router-link-active {
+  background: transparent !important;
+  background-color: transparent !important;
+  color: #14b8a6 !important;
+  font-weight: 600 !important;
+}
+
+::ng-deep .p-menuitem-link.router-link-active .p-menuitem-text {
+  color: #14b8a6 !important;
+}
+
+::ng-deep .p-menuitem-link.router-link-active .p-menuitem-icon {
+  color: #14b8a6 !important;
+}
+
+/* Make icons more visible */
+::ng-deep .p-panelmenu-header a .p-menuitem-icon,
+::ng-deep .p-menuitem-link .p-menuitem-icon {
+  color: white !important;
+  margin-right: 0.75rem !important;
+  font-size: 1.1rem !important;
+}
+
+::ng-deep .p-panelmenu-header:hover a .p-menuitem-icon,
+::ng-deep .p-menuitem-link:hover .p-menuitem-icon {
+  color: #14b8a6 !important;
+}
+
+::ng-deep .p-panelmenu-header.p-highlight a .p-menuitem-icon,
+::ng-deep .p-menuitem-link.router-link-active .p-menuitem-icon {
+  color: #14b8a6 !important;
+}
+
+/* Make submenu icons visible (gray) */
+::ng-deep .p-menuitem-link .p-menuitem-icon {
+  color: #9ca3af !important;
+}
+
+::ng-deep .p-menuitem-link:hover .p-menuitem-icon {
+  color: #14b8a6 !important;
+}
+
+::ng-deep .p-menuitem-link.router-link-active .p-menuitem-icon {
+  color: #14b8a6 !important;
+}

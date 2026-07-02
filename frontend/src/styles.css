@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* Styling input lebih jelas */
+.p-inputtext,
+.p-inputtextarea,
+.p-inputnumber {
+  border: 1px solid rgba(148, 163, 184, 0.5) !important;
+  border-radius: 6px !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Dropdown tanpa border, tapi trigger tetap bisa diklik */
+.p-dropdown {
+  border: none !important;
+  transition: all 0.2s ease !important;
+}
+
+.p-dropdown .p-dropdown-trigger {
+  border-left: none !important;
+  background-color: transparent !important;
+  cursor: pointer;
+}
+
+.p-inputtext:focus,
+.p-inputtextarea:focus,
+.p-inputnumber:focus,
+.p-dropdown:focus-within {
+  border-color: #14b8a6 !important;
+  box-shadow: 0 0 0 2px rgba(20, 184, 166, 0.2) !important;
+  outline: none !important;
+}
+
+.p-inputtext:hover,
+.p-inputtextarea:hover,
+.p-inputnumber:hover,
+.p-dropdown:hover {
+  border-color: rgba(148, 163, 184, 0.8) !important;
+}
+
+/* Styling dialog lebih bagus */
+.p-dialog {
+  border-radius: 12px !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04) !important;
+}
+
+.p-dialog-header {
+  border-bottom: 1px solid #f3f4f6 !important;
+}
+
+.p-dialog-content {
+  padding: 1.5rem !important;
+}
